@@ -1,5 +1,5 @@
 {
-  "nix_installer_action_revision": "2559b44fed7d4fc978e8dd0e379661afb8b73590",
-  "determinate_nix_tag": "v3.24.5",
+  "nix_installer_action_revision": "c8249a3f7a40404c74628cf4686960563414c544",
+  "determinate_nix_tag": "v3.25.0",
   "checkout_action_tag": "v7.0.1"
 }
